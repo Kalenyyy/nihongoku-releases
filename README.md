@@ -22,4 +22,4 @@ Kurang fitur apa atau nemu bug?
 
 ## Dukung Pengembangan
 Aplikasi ini **100% gratis** untuk siapa saja. Kalau merasa terbantu dan mau mentraktir developer:
-- Trakteer: *(isi link Trakteer kamu di sini)*
+- Trakteer: https://trakteer.id/nihongoku_id/gift
