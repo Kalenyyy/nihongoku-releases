@@ -1,4 +1,4 @@
-# NihongoKu — Aplikasi Belajar Bahasa Jepang (Android)
+# NihongoKu : Aplikasi Belajar Bahasa Jepang (Android)
 
 Aplikasi belajar bahasa Jepang gratis, offline, dan tanpa iklan. Masih terus dikembangkan berdasarkan masukan teman-teman!
 
@@ -18,8 +18,8 @@ Aplikasi belajar bahasa Jepang gratis, offline, dan tanpa iklan. Masih terus dik
 ## Masukan & Lapor Bug
 Kurang fitur apa atau nemu bug?
 - Tulis di tab **[Issues](../../issues)** di repo ini, atau
-- Komen langsung di TikTok: `@nihongoku.app` *(sesuaikan dengan username TikTok kamu)*
+- Komen langsung di TikTok: `@nihongoku_id`
 
 ## Dukung Pengembangan
 Aplikasi ini **100% gratis** untuk siapa saja. Kalau merasa terbantu dan mau mentraktir developer:
-- ☕ **Trakteer:** *(isi link Trakteer kamu di sini)*
+- Trakteer: *(isi link Trakteer kamu di sini)*
